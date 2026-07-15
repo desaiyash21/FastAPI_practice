@@ -1,0 +1,22 @@
+# Virtual environment (Your specific folder)
+myvenv/
+
+# Standard Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.secret
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+.DS_Store

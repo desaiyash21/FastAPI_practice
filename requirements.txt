@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pydantic[email]
+pandas
+scikit-learn
+streamlit
+requests
